@@ -46,4 +46,4 @@ Advance only if the motion result exceeds the simple controls and survives a fre
 | 02 — Pilot controls | Hosted CPU | Counts, exclusions and confusion matrices |
 | 03 — Optional pretrained comparison | Hosted GPU if available | Metrics, runtime and model version |
 
-Only stage 00 is implemented. These are interactive milestones. There are no scheduled cloud jobs. Export outputs after each stage. Publish only reviewed aggregate results and examples cleared for publication.
+Stages 00 and 01 are implemented. These are interactive milestones. There are no scheduled cloud jobs. Export outputs after each stage. Publish only reviewed aggregate results and examples cleared for publication.
