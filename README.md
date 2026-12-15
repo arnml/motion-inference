@@ -4,7 +4,15 @@ How much of a movement can a camera recover when the contact point is hidden?
 
 [Open the pilot planner in Colab](https://colab.research.google.com/github/arnml/motion-inference/blob/main/notebooks/00_pilot.ipynb) · [Study protocol](docs/protocol.md) · [Evidence and datasets](docs/evidence.md)
 
-**Status** — Synthetic geometry complete. Human trials pending.
+**Status** — Synthetic geometry and a real phone tracking benchmark complete. Human gesture and drawing trials pending.
+
+## Experiments 04 and 05 · Real phone video
+
+[Results, exclusions and data credit](docs/phone.md) · [Run in Colab](https://colab.research.google.com/github/arnml/motion-inference/blob/main/notebooks/04_05_phone.ipynb)
+
+![Masked phone corner benchmark](docs/phone.svg)
+
+## Planned human pilots
 
 | Study | Camera input | Question |
 | --- | --- | --- |

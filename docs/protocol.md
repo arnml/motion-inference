@@ -45,7 +45,7 @@ Advance only if the motion result exceeds the simple controls and survives a fre
 | 01 — Synthetic geometry | Hosted CPU | Configuration and error plots |
 | 02 — Measurement noise | Hosted CPU | RMS and P95 tables |
 | 03 — Perspective | Hosted CPU | Angle and depth comparisons |
-| 04 — Pilot controls | Hosted CPU | Counts, exclusions and confusion matrices |
-| 05 — Optional pretrained comparison | Hosted GPU if available | Metrics, runtime and model version |
+| 04 — Real phone corner tracking | Hosted CPU | Classical baseline and exclusions |
+| 05 — Pretrained comparison | Hosted CPU | Paired errors and threshold counts |
 
-Stages 00 through 03 are implemented. These are interactive milestones. There are no scheduled cloud jobs. Export outputs after each stage. Publish only reviewed aggregate results and examples cleared for publication.
+Stages 00 through 05 are implemented. The [dataset comparison](phone.md) tests tracking only. The four-choice pilots above remain unrun. There are no scheduled cloud jobs. Export outputs after each stage. Publish only reviewed aggregate results and examples cleared for publication.
