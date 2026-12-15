@@ -1,0 +1,26 @@
+# Keep all observations, answers, generated files and credentials private.
+data/
+raw/
+private/
+artifacts/
+runs/
+pilot_orders/
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.zip
+*.csv
+*.parquet
+*.pt
+*.pth
+*.safetensors
+.env*
+*.pem
+*.key
+*credentials*.json
+*token*.json
+.ipynb_checkpoints/
+__pycache__/
+.venv/
