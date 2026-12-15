@@ -13,9 +13,15 @@ How much of a movement can a camera recover when the contact point is hidden?
 
 These are separate four-choice tests. Success would show evidence of movement in the view we tested. It would leave handwriting transcription and message recovery unproven.
 
+## Experiment 02 · Measurement noise
+
+[Results and explanation](docs/noise.md) · [Run in Colab](https://colab.research.google.com/github/arnml/motion-inference/blob/main/notebooks/02_noise.ipynb)
+
+![Tip error by noise and spacing](docs/noise.svg)
+
 ## Start in Colab
 
-1. Open the notebook above using a hosted CPU runtime. The planner uses only the Python standard library. It does not read a camera, mount storage, or install packages.
+1. Open the pilot planner using a hosted CPU runtime. The planner uses only the Python standard library. It does not read a camera, mount storage, or install packages.
 2. Run the cells to generate two randomized recording orders per study and a separate private answer key. Save the files before disconnecting if you intend to use them.
 3. Read the [protocol](docs/protocol.md) before recording. Keep recordings and keys outside this repository. Use only your own staged gestures or those of people who agree to participate.
 

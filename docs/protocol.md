@@ -43,7 +43,8 @@ Advance only if the motion result exceeds the simple controls and survives a fre
 | --- | --- | --- |
 | 00 — Trial planning | Hosted CPU | Orders, key, seed |
 | 01 — Synthetic geometry | Hosted CPU | Configuration and error plots |
-| 02 — Pilot controls | Hosted CPU | Counts, exclusions and confusion matrices |
-| 03 — Optional pretrained comparison | Hosted GPU if available | Metrics, runtime and model version |
+| 02 — Measurement noise | Hosted CPU | RMS and P95 tables |
+| 03 — Pilot controls | Hosted CPU | Counts, exclusions and confusion matrices |
+| 04 — Optional pretrained comparison | Hosted GPU if available | Metrics, runtime and model version |
 
-Stages 00 and 01 are implemented. These are interactive milestones. There are no scheduled cloud jobs. Export outputs after each stage. Publish only reviewed aggregate results and examples cleared for publication.
+Stages 00 through 02 are implemented. These are interactive milestones. There are no scheduled cloud jobs. Export outputs after each stage. Publish only reviewed aggregate results and examples cleared for publication.
