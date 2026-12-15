@@ -13,6 +13,12 @@ How much of a movement can a camera recover when the contact point is hidden?
 
 These are separate four-choice tests. Success would show evidence of movement in the view we tested. It would leave handwriting transcription and message recovery unproven.
 
+## Experiment 03 · Camera angle and depth
+
+[Results and explanation](docs/perspective.md) · [Run in Colab](https://colab.research.google.com/github/arnml/motion-inference/blob/main/notebooks/03_perspective.ipynb)
+
+![Calibrated tip error](docs/perspective.svg)
+
 ## Experiment 02 · Measurement noise
 
 [Results and explanation](docs/noise.md) · [Run in Colab](https://colab.research.google.com/github/arnml/motion-inference/blob/main/notebooks/02_noise.ipynb)
